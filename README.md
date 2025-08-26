@@ -22,7 +22,7 @@ npm run dev
 ```
 
 
-
+```bash
 root/
  ├── backend/                  # Node.js backend (all AI/RAG logic lives here)
  │    ├── node_modules/
@@ -69,3 +69,4 @@ root/
       ├── package.json
       ├── vite.config.js
       └── README.md
+```
